@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="VCamTitle">Virtual Camera (VCAMPro)</string>
+    <string name="VCamSubtitle">Play gallery video or live stream in calls &amp; camera</string>
+    <string name="VCamStreamUrlLabel">HLS/HTTP/RTMP/RTSP Url:</string>
+    <string name="VCamStreamUrlHint">rtsp://192.168.1.12:554/live or rtmp://... or .m3u8</string>
+    <string name="VCamBtnSaveStream">Save HLS/HTTP/RTMP/RTSP</string>
+    <string name="VCamBtnSelectVideo">Select Video</string>
+    <string name="VCamBtnViewVideo">View Video</string>
+    <string name="VCamBtnViewStream">View Live Stream</string>
+    <string name="VCamSwitchVideo">Video Switch</string>
+    <string name="VCamSwitchLiveStream">Live Streaming Switch</string>
+    <string name="VCamSwitchVolume">Volume Switch</string>
+    <string name="VCamSwitchSoftDecoding">Soft Decoding</string>
+    <string name="VCamSwitchHardDecoding">Hard Decoding</string>
+    <string name="VCamSwitchRealScene">Open The Real Scene</string>
+    <string name="VCamToastVideoOpen">Video Switch Open</string>
+    <string name="VCamToastVideoClose">Video Switch Close</string>
+    <string name="VCamToastLiveOpen">Live Streaming Switch Open</string>
+    <string name="VCamToastLiveClose">Live Streaming Switch Close</string>
+    <string name="VCamToastVolumeOpen">Volume Switch Open</string>
+    <string name="VCamToastVolumeClose">Volume Switch Close</string>
+    <string name="VCamToastHardDecodingOpen">Hard Decoding Open</string>
+    <string name="VCamToastSoftDecodingOpen">Soft Decoding Open</string>
+    <string name="VCamToastRealSceneOpen">Open The Real Scene Open</string>
+    <string name="VCamToastRealSceneClose">Open The Real Scene Close</string>
+    <string name="VCamToastStreamSaved">Stream URL Saved</string>
+    <string name="VCamToastStreamInvalid">Please enter a valid HLS/HTTP/RTMP/RTSP URL</string>
+    <string name="VCamToastVideoSelected">Video Selected: %1$s</string>
+    <string name="VCamToastVideoSelectFailed">Could not read selected video</string>
+    <string name="VCamToastNoVideoSelected">Please tap Select Video first</string>
+    <string name="VCamToastNoStreamUrl">Please enter and save a stream URL first</string>
+    <string name="VCamPreviewTitleVideo">Video Preview</string>
+    <string name="VCamPreviewTitleStream">Live Stream Preview</string>
+    <string name="VCamClose">Close</string>
+    <string name="VCamFloatingToggleShow">Show Floating Icon</string>
+    <string name="VCamFloatingToggleHide">Hide Floating Icon</string>
+    <string name="VCamResolutionLabel">Resolution: %1$s</string>
+</resources>

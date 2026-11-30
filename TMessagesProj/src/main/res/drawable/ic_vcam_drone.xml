@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Drone / Virtual Camera Icon matching VCAMPro floating icon -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3B5284"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M3,6.5 H8 M16,6.5 H21 M5.5,6.5 V9.5 L8.5,11 M18.5,6.5 V9.5 L15.5,11" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3B5284"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M7,11 H17 C18.1,11 19,11.9 19,13 V14.5 C19,15.6 18.1,16.5 17,16.5 H7 C5.9,16.5 5,15.6 5,14.5 V13 C5,11.9 5.9,11 7,11 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3B5284"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M6.5,16.5 L4.5,19.5 M17.5,16.5 L19.5,19.5" />
+    <path
+        android:fillColor="#4E8DF5"
+        android:strokeColor="#2C3E6B"
+        android:strokeWidth="1.4"
+        android:pathData="M12,11.8 A3.2,3.2 0 1,0 12,18.2 A3.2,3.2 0 1,0 12,11.8 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11.1,14.1 A0.9,0.9 0 1,0 12.9,14.1 A0.9,0.9 0 1,0 11.1,14.1 Z" />
+</vector>

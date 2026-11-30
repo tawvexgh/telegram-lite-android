@@ -150,7 +150,7 @@ public class VirtualCameraConfig {
                 }
             }
         };
-        if (AndroidUtilities.isUIThread()) {
+        if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) {
             task.run();
         } else {
             AndroidUtilities.runOnUIThread(task);
